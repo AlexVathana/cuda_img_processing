@@ -1,0 +1,3 @@
+/home/pvath/cuda-image_proc/build/CMakeFiles/cuda_image_opt.dir
+/home/pvath/cuda-image_proc/build/CMakeFiles/edit_cache.dir
+/home/pvath/cuda-image_proc/build/CMakeFiles/rebuild_cache.dir
